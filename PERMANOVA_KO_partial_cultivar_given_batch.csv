@@ -1,0 +1,2 @@
+"analysis","model","samples","features","df_cultivar","df_residual","SS_batch","SS_cultivar_partial","SS_residual_full_model","pseudo_F","partial_R2","R2_total","exact_p_upper_tail","exceedances","permutations"
+"PICRUSt2 bacteria-only KO profile; Bray-Curtis PERMANOVA","cultivar + sequencing_batch; cultivar partial effect conditional on batch",16,8361,3,11,0.00447151047827028,0.026114918706269,0.0227874786439483,4.20207533352602,0.534021236612298,0.489282493427069,0.00436507936507937,27720,6350400
